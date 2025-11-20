@@ -1,3 +1,5 @@
 ## New Section 
 Feature work
-No line is from master
+=======
+That line is Master
+>>>>>>> conflict-branch
